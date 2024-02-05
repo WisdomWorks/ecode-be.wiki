@@ -25,12 +25,18 @@
     - **…**
   - **security** (all methods related to security will be stored here)
     - **…**
-  - **utils** (common method such as Excel Helper, Json convert)
-    - **excelHelper**
-      - `ExcelHelper.java`
-    - **Json**
-      - `JsonConvert`
-    - **…**
+  - **utils** 
+    - DateUtil.java
+  - **helper**
+    - `ExcelHelper.java`
+    - `JsonConvert`
+  - **constants**
+    - `DataType.java`
+  - **validator**
+    - **date**
+      - `DateComparison.java` (@interface)
+      - `DateComparisonValidator.java`
+
   - **controllers** (API)
     - `TopicController.java`
     - `UserController.java`
